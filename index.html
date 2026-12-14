@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Не удаётся получить доступ к сайту</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #202124;
+      background: #fff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: flex-start;
+      justify-content: center;
+      padding: 18vh 24px 48px;
+    }
+    main { width: 100%; max-width: 600px; }
+    .icon {
+      width: 42px;
+      height: 42px;
+      margin-bottom: 28px;
+      color: #5f6368;
+    }
+    h1 {
+      margin: 0 0 18px;
+      font-size: 24px;
+      line-height: 1.35;
+      font-weight: 500;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0 0 12px;
+      color: #5f6368;
+      font-size: 14px;
+      line-height: 1.65;
+    }
+    .code {
+      margin-top: 18px;
+      color: #80868b;
+      font-size: 12px;
+      letter-spacing: .02em;
+    }
+    .download-area {
+      margin-top: 34px;
+      padding-top: 14px;
+      border-top: 1px solid #f1f3f4;
+    }
+    .download-link {
+      color: #5f6368;
+      font-size: 12px;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+    .download-link:hover { color: #1a73e8; }
+    .download-note {
+      margin-top: 7px;
+      color: #9aa0a6;
+      font-size: 11px;
+    }
+    @media (max-width: 480px) {
+      body { padding-top: 14vh; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <svg class="icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+      <path d="M10 5.5h19l9 9V42H10V5.5Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+      <path d="M29 5.5v9h9M17 23h14M17 29h14M17 35h9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+    </svg>
+
+    <h1>Не удаётся получить доступ к сайту</h1>
+    <p>Возможно, веб-страница временно недоступна или перемещена на новый адрес.</p>
+    <p>Проверьте подключение и попробуйте открыть страницу позже.</p>
+    <div class="code">ERR_CONNECTION_FAILED</div>
+
+    <div class="download-area">
+      <a class="download-link" href="/downloads/package.zip" download>
+        Узнать об ошибке
+      </a>
+    </div>
+  </main>
+</body>
+</html>
